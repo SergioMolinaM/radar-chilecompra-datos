@@ -1,9 +1,27 @@
 {
- "obtenido_utc": "2026-12-11T11:35:23+00:00",
- "after_chile": "2026-12-01T07:35:23",
+ "obtenido_utc": "2026-12-14T12:16:22+00:00",
+ "after_chile": "2026-12-04T08:16:22",
  "paginas": 1,
  "completo": true,
  "posts": [
+  {
+   "id": 57835,
+   "date": "2026-12-11T09:37:33",
+   "date_gmt": "2026-12-11T12:37:33",
+   "link": "https://www.chilecompra.gob.cl/2026/12/el-estado-si-compra-en-verano-chilecompra-invita-a-proveedores-a-charla-sobre-las-compras-para-el-regreso-a-clases/",
+   "title": {
+    "rendered": "El Estado sí compra en verano: ChileCompra invita a proveedores a charla sobre las compras para el regreso a clases"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\"><strong>La actividad virtual será el miércoles 16 de diciembre, de 15:00 a 16:00 horas. Contará con la participación de la Dirección de Educación Pública, que explicará cómo se preparan los Servicios Locales de Educación Pública para el inicio del año escolar.</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://capacitacion.chilecompra.cl/course/view.php?id=2294\" data-type=\"link\" data-id=\"https://capacitacion.chilecompra.cl/course/view.php?id=2294\"><strong>Inscríbete aquí.</strong></a></li>\n</ul>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"576\" src=\"https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-1024x576.webp\" alt=\"\" class=\"wp-image-57836\" srcset=\"https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-1024x576-1.webp 1024w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-300x169.webp 300w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-768x432.webp 768w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-320x180.webp 320w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-1536x864.webp 1536w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-650x366.webp 650w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna-350x197.webp 350w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/masterclass-verano-interna.webp 1920w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /><figcaption class=\"wp-element-caption\">Descripción: Nombre de masterclass con fondo de salón de clases.</figcaption></figure>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n\n\n\n<p class=\"wp-block-paragraph\">Que llegue el verano no significa que se detengan las compras públicas. Durante estos meses, los Servicios Locales de Educación Pública (SLEP) preparan lo que necesitarán sus establecimientos para el regreso a clases. Para los proveedores que quieren hacer negocios con el Estado, esto abre una oportunidad de anticiparse.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Con este foco, ChileCompra realizará la charla virtual &#8220;El Estado sí compra en verano: conoce cómo se preparan para el regreso a clases&#8221;. La actividad será el miércoles 16 de diciembre, de 15:00 a 16:00 horas, y está abierta a todos los proveedores interesados.</p>\n\n\n\n<p class=\"wp-block-paragraph\">La charla tendrá formato de conversación. Diego Miranda, del Departamento de Gestión y Participación de Proveedores de ChileCompra, entrevistará a Ignacio Menz, de la División de Gestión y Presupuesto de la Dirección de Educación Pública. Ambos hablarán de cómo los SLEP planifican sus compras antes de que empiece el año escolar y de lo que deben tener en cuenta las empresas que quieran participar en esos procesos a través de Mercado Público.</p>\n\n\n\n<p class=\"wp-block-paragraph\">La charla será en línea y gratuita. Los interesados deben ingresar al curso e inscribirse <a href=\"https://capacitacion.chilecompra.cl/course/view.php?id=2294\" data-type=\"link\" data-id=\"https://capacitacion.chilecompra.cl/course/view.php?id=2294\">aqui.</a></p>\n\n\n\n<p class=\"wp-block-paragraph\">Quienes todavía no tengan cuenta deben hacer clic en &#8220;Continuar&#8221; para registrarse. El link de conexión a Zoom estará disponible dentro del curso.</p>\n",
+    "protected": false
+   },
+   "categories": [
+    1,
+    915,
+    109
+   ]
+  },
   {
    "id": 57830,
    "date": "2026-12-10T11:50:19",
@@ -117,26 +135,6 @@
     915,
     109,
     1046
-   ]
-  },
-  {
-   "id": 57783,
-   "date": "2026-12-03T11:58:25",
-   "date_gmt": "2026-12-03T14:58:25",
-   "link": "https://www.chilecompra.gob.cl/2026/12/chilecompra-comparte-su-experiencia-en-gestion-usuaria-y-compra-publica-de-innovacion-con-delegacion-de-guatemala/",
-   "title": {
-    "rendered": "ChileCompra comparte su experiencia en gestión usuaria y Compra Pública de Innovación con delegación de Guatemala"
-   },
-   "content": {
-    "rendered": "\n<p class=\"wp-block-paragraph\">Como parte del vínculo permanente de ChileCompra con otros sistemas de Compras Públicas a nivel internacional, el martes 1 de diciembre el servicio recibió a una delegación de Guatemala en un encuentro enfocado en la gestión usuaria y la experiencia chilena con la Compra Pública de Innovación (CPI).</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"400\" src=\"https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/Bilateral-ChileCompra_Guatemala_2026.webp\" alt=\"\" class=\"wp-image-57796\" srcset=\"https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/Bilateral-ChileCompra_Guatemala_2026.webp 800w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/Bilateral-ChileCompra_Guatemala_2026-300x150.webp 300w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/Bilateral-ChileCompra_Guatemala_2026-768x384.webp 768w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/Bilateral-ChileCompra_Guatemala_2026-350x175.webp 350w, https://www.chilecompra.gob.cl/wp-content/uploads/2026/12/Bilateral-ChileCompra_Guatemala_2026-650x325.webp 650w\" sizes=\"auto, (max-width: 800px) 100vw, 800px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">ChileCompra recibió este martes a una delegación guatemalteca compuesta por equipos de trabajo del <a href=\"https://www.minfin.gob.gt/\">Ministerio de Finanzas Públicas (MINFIN)</a> y del <a href=\"https://www.guatecompras.gt/\">Sistema de Información de Contrataciones y Adquisiciones del Estado, Guatecompras</a>, con la que dialogaron en torno a sus experiencias, aprendizajes y próximos desafíos en el ámbito de la innovación.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Por parte de Guatemala, el encuentro estuvo encabezado por el <strong>viceministro de Transparencia Fiscal y Adquisiciones del Estado, Carlos Melgar,</strong> quien estuvo acompañado de autoridades y equipos técnicos vinculados a la gestión de las compras públicas. De ChileCompra en tanto, la reunión estuvo liderada por su <strong>director (s), Cristián Céspedes,</strong> la jefa de División de Gestión Usuaria, <strong>Mireya Valdebenito,</strong> y la jefa de Departamento de Gestión y Asesoría de Organismos Compradores, <strong>Paula Moreno.</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Ambas instituciones intercambiaron experiencias sobre gestión usuaria, fortalecimiento de capacidades y modernización de los sistemas de compras públicas, identificando desafíos comunes y oportunidades de colaboración para mejorar la eficiencia, transparencia y calidad de los servicios que reciben las personas usuarias.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Uno de los principales temas de interés para la delegación guatemalteca fue la experiencia chilena en Compra Pública de Innovación (CPI), <a href=\"https://www.chilecompra.gob.cl/normativa/\">herramienta incorporada en la modernización de la Ley de Compras Públicas</a> que permite utilizar el poder de compra del Estado para impulsar el desarrollo de soluciones innovadoras a problemas públicos complejos.</p>\n\n\n\n<p class=\"wp-block-paragraph\">En la ocasión, ChileCompra presentó los avances que ha tenido el país en esta materia, incluyendo los procedimientos de <strong>Contratos para la Innovación y Diálogos Competitivos de Innovación,</strong> así como el acompañamiento técnico que actualmente se entrega a organismos públicos para implementar este tipo de iniciativas.</p>\n\n\n\n<p class=\"wp-block-paragraph\">El encuentro de ChileCompra y la delegación de Guatemala permitió fortalecer los vínculos de cooperación entre ambos países y conocer distintas visiones sobre cómo las compras públicas pueden transformarse en una herramienta estratégica para promover la innovación, modernizar la gestión del Estado y generar valor público para la ciudadanía.</p>\n",
-    "protected": false
-   },
-   "categories": [
-    1012,
-    1,
-    915,
-    109,
-    1077
    ]
   }
  ]
